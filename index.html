@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Resume</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #f5f5f5;
+      color: #333;
+    }
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 20px auto;
+      background: #fff;
+      padding: 20px;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+      border-bottom: 2px solid #eee;
+    }
+    header h1 {
+      font-size: 32px;
+      color: #222;
+    }
+    header p {
+      font-size: 14px;
+      color: #666;
+    }
+    .about {
+      margin: 20px 0;
+      text-align: center;
+    }
+    .about img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+    }
+    .about h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+    section {
+      margin: 20px 0;
+    }
+    h2 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 5px;
+      color: #444;
+    }
+    .portfolio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+    .project {
+      background: #fafafa;
+      padding: 15px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      transition: transform 0.2s;
+    }
+    .project:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    }
+    .project h3 {
+      margin-bottom: 8px;
+      font-size: 18px;
+      color: #333;
+    }
+    .resume-item {
+      margin-bottom: 15px;
+    }
+    .resume-item span {
+      float: right;
+      font-size: 14px;
+      color: #888;
+    }
+    .skills span {
+      display: inline-block;
+      background: #eee;
+      padding: 5px 10px;
+      border-radius: 20px;
+      margin: 5px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>John Doe</h1>
+      <p>Email: johndoe@email.com | Phone: +123456789 | Location: Kathmandu, Nepal</p>
+    </header>
+
+    <section class="about">
+      <img src="https://via.placeholder.com/120" alt="Profile Photo">
+      <h2>About Me</h2>
+      <p>I’m a passionate web developer specializing in building clean and responsive websites. I love solving problems and creating digital experiences.</p>
+    </section>
+
+    <section>
+      <h2>Portfolio</h2>
+      <div class="portfolio">
+        <div class="project">
+          <h3>Project 1</h3>
+          <p>Personal portfolio website built using HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="project">
+          <h3>Project 2</h3>
+          <p>E-commerce website with shopping cart and checkout system.</p>
+        </div>
+        <div class="project">
+          <h3>Project 3</h3>
+          <p>Blog platform with admin dashboard and user authentication.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="resume-item">
+        <strong>Frontend Developer - ABC Company</strong> <span>2022 - Present</span>
+        <p>Developed responsive web applications and collaborated with design teams.</p>
+      </div>
+      <div class="resume-item">
+        <strong>Intern - XYZ Solutions</strong> <span>2021 - 2022</span>
+        <p>Assisted in coding and debugging, gaining real-world development experience.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="resume-item">
+        <strong>Bachelor of Computer Science</strong> - Tribhuvan University <span>2018 - 2022</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>Node.js</span>
+        <span>Python</span>
+        <span>Git</span>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
